@@ -175,68 +175,7 @@ npm start
 
 Open your browser: **http://localhost:3000**
 
----
 
-## 🔑 Test Accounts
-
-### 👨‍🎓 Student Accounts
-
-| Name | Email | Password | Interests |
-|---|---|---|---|
-| Arjun Sharma | arjun@student.edu | password123 | Coding, Gaming, Science |
-| Priya Patel | priya@student.edu | password123 | Music, Dance, Art |
-| Rahul Gupta | rahul@student.edu | password123 | Sports, Coding, Business |
-| Sneha Reddy | sneha@student.edu | password123 | Debate, Literature, Business |
-
-### 🏢 Club Accounts
-
-| Club | Email | Password | Category |
-|---|---|---|---|
-| CodeCraft Club | codecraft@campus.edu | password123 | Technical |
-| Rhythm & Soul | rhythm@campus.edu | password123 | Cultural |
-| Sports Committee | sports@campus.edu | password123 | Sports |
-| E-Cell Campus | ecell@campus.edu | password123 | Academic |
-
----
-
-## 🔌 API Endpoints
-
-### Auth
-```
-POST /auth/signup       - Create account
-POST /auth/login        - Login
-GET  /auth/logout       - Logout
-GET  /auth/profile      - View profile
-POST /auth/profile      - Update profile
-```
-
-### Events
-```
-GET    /events          - All events (with filters)
-GET    /events/:id      - Event detail
-GET    /events/create   - Create form (club only)
-POST   /events/create   - Create event (club only)
-GET    /events/:id/edit - Edit form
-PUT    /events/:id      - Update event
-DELETE /events/:id      - Delete event
-```
-
-### Registrations
-```
-POST   /registrations/:eventId   - Register for event
-DELETE /registrations/:eventId   - Unregister
-GET    /registrations/my         - My registrations
-```
-
-### API (JSON)
-```
-POST /api/chatbot           - AI chatbot
-POST /api/detect-category   - Auto-detect category from text
-GET  /api/recommendations   - Get AI recommendations
-GET  /api/events/search     - Live event search
-```
-
----
 
 ## 🧠 AI Features Explained
 
@@ -363,10 +302,6 @@ To use Google's Gemini API for smarter responses, add your key to `.env` and mod
 
 ---
 
-## 📄 License
 
-MIT — Free to use for educational purposes.
 
----
-
-**Built with ❤️ as a college major project | CampusConnect AI 2024**
+**Built with ❤️ as a college major project | CampusConnect AI 2026**
